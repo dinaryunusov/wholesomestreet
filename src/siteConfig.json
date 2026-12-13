@@ -40,17 +40,17 @@
     {
       "id": "1728534585739",
       "title": "Main store",
-      "url": "https://shop.wholesomestreet.com"
+      "url": "https://shopify.wholesomestreet.com"
+    },
+    {
+      "id": "1728534585741d",
+      "title": "Brick Owl store",
+      "url": "https://brickowl.wholesomestreet.com"
     },
     {
       "id": "1728534585740",
-      "title": "Bricklink store",
+      "title": "BrickLink store",
       "url": "https://bricklink.wholesomestreet.com"
-    },
-    {
-      "id": "1728534585741",
-      "title": "Brick Owl store",
-      "url": "https://brickowl.wholesomestreet.com"
     }
   ]
 }
