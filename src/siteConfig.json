@@ -39,8 +39,8 @@
   "customLinks": [
     {
       "id": "1728534585739",
-      "title": "Main store",
-      "url": "https://shopify.wholesomestreet.com"
+      "title": "BrickLink store",
+      "url": "https://bricklink.wholesomestreet.com"
     },
     {
       "id": "1728534585741d",
@@ -49,8 +49,8 @@
     },
     {
       "id": "1728534585740",
-      "title": "BrickLink store",
-      "url": "https://bricklink.wholesomestreet.com"
+      "title": "Shopify store",
+      "url": "https://shopify.wholesomestreet.com"
     }
   ]
 }
